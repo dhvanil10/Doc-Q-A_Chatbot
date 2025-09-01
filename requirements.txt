@@ -1,0 +1,9 @@
+openai
+pdf2image
+pytesseract
+python-dotenv
+faiss-cpu
+sentence-transformers
+scikit-learn
+Pillow
+pymupdf
